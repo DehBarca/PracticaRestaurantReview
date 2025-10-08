@@ -5,6 +5,7 @@
         "target": "esnext",
         "module": "nodenext",
         "esModuleInterop": true,
-        "resolveJsonModule": true
+        "resolveJsonModule": true,
+        "strict": true
     }
 }
