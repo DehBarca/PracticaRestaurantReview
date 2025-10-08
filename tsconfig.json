@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "baseUrl": "src",
+        "outDir": "dist",
+        "target": "esnext",
+        "module": "nodenext",
+        "esModuleInterop": true,
+        "resolveJsonModule": true
+    }
+}
